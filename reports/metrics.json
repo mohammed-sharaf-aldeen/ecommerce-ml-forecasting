@@ -1,0 +1,154 @@
+{
+  "forecasting": {
+    "test_days": 60,
+    "time_series_cv_splits": 3,
+    "categories": {
+      "Beauty": {
+        "cv_mae": 3.706335276124339
+      },
+      "Books": {
+        "cv_mae": 3.715123764545639
+      },
+      "Electronics": {
+        "cv_mae": 4.284762087623025
+      },
+      "Home": {
+        "cv_mae": 3.8240858037217413
+      },
+      "Sports": {
+        "cv_mae": 3.4145259965728716
+      }
+    },
+    "results": [
+      {
+        "category": "Beauty",
+        "model": "seasonal_naive",
+        "mae": 4.95,
+        "rmse": 6.614378277661476,
+        "smape": 15.209818560299246
+      },
+      {
+        "category": "Beauty",
+        "model": "random_forest",
+        "mae": 3.3515430405242905,
+        "rmse": 4.792394152575334,
+        "smape": 10.348582204295138
+      },
+      {
+        "category": "Beauty",
+        "model": "holt_winters",
+        "mae": 2.8565597503961624,
+        "rmse": 4.279341750321333,
+        "smape": 8.781425720213413
+      },
+      {
+        "category": "Books",
+        "model": "seasonal_naive",
+        "mae": 3.966666666666667,
+        "rmse": 5.06951674225463,
+        "smape": 10.393972855057461
+      },
+      {
+        "category": "Books",
+        "model": "random_forest",
+        "mae": 3.2269109577922075,
+        "rmse": 4.344840612146646,
+        "smape": 8.453771871478995
+      },
+      {
+        "category": "Books",
+        "model": "holt_winters",
+        "mae": 2.9397433612122787,
+        "rmse": 4.062024115402762,
+        "smape": 7.7132539908937146
+      },
+      {
+        "category": "Electronics",
+        "model": "seasonal_naive",
+        "mae": 5.066666666666666,
+        "rmse": 7.966596931354483,
+        "smape": 11.279593023617213
+      },
+      {
+        "category": "Electronics",
+        "model": "random_forest",
+        "mae": 3.830296908184407,
+        "rmse": 6.126925568301982,
+        "smape": 8.665496401180992
+      },
+      {
+        "category": "Electronics",
+        "model": "holt_winters",
+        "mae": 3.396267378248669,
+        "rmse": 5.831658228591453,
+        "smape": 7.588215334005806
+      },
+      {
+        "category": "Home",
+        "model": "seasonal_naive",
+        "mae": 4.933333333333334,
+        "rmse": 6.134601318205881,
+        "smape": 13.790450714253938
+      },
+      {
+        "category": "Home",
+        "model": "random_forest",
+        "mae": 3.8613314033189026,
+        "rmse": 4.936735104964793,
+        "smape": 10.693165879863052
+      },
+      {
+        "category": "Home",
+        "model": "holt_winters",
+        "mae": 3.34041414510238,
+        "rmse": 4.341415145263795,
+        "smape": 9.335413317945823
+      },
+      {
+        "category": "Sports",
+        "model": "seasonal_naive",
+        "mae": 4.9,
+        "rmse": 5.930148958219065,
+        "smape": 17.590151051171834
+      },
+      {
+        "category": "Sports",
+        "model": "random_forest",
+        "mae": 3.4812362974987976,
+        "rmse": 4.299985029982244,
+        "smape": 12.474033181096488
+      },
+      {
+        "category": "Sports",
+        "model": "holt_winters",
+        "mae": 3.3648502975719476,
+        "rmse": 4.171929493241815,
+        "smape": 12.060108245524365
+      }
+    ]
+  },
+  "recommender": {
+    "evaluated_users": 1999,
+    "k": 5,
+    "item_based_hit_rate": 0.11255627813906953,
+    "popularity_hit_rate": 0.1025512756378189
+  },
+  "sentiment": {
+    "evaluated_reviews": 1214,
+    "accuracy": 1.0,
+    "labels": [
+      "negative",
+      "positive"
+    ],
+    "confusion_matrix": [
+      [
+        318,
+        0
+      ],
+      [
+        0,
+        896
+      ]
+    ]
+  }
+}
